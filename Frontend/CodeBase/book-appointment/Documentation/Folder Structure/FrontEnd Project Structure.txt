@@ -1,0 +1,43 @@
+📁 schedule-ai/
+│
+├─ 📁 public/                  # Public assets like favicon, index.html
+│   └─ 🌐 index.html
+│
+├─ 📁 src/                     # Source code
+│   ├─ 📁 assets/              # Images, icons, placeholder gifs
+│   │   ├─ 🖼 placeholder_loading_image.gif
+│   │   └─ 🖼 ...other images
+│   │
+│   ├─ 📁 components/          # Vue components
+│   │   ├─ 🧩 Base-Footer.vue
+│   │   ├─ 🧩 Base-Navbar.vue
+│   │   ├─ 🧩 Base-Notification-Modal.vue
+│   │   ├─ 🧩 GetInputData.vue
+│   │   └─ 🧩 History.vue
+│   │
+│   ├─ 📁 views/               # Vue pages
+│   │   ├─ 🖥 HomeView.vue
+│   │   ├─ 🖥 PredictionView.vue
+│   │   └─ 🖥 404.vue
+│   │
+│   ├─ 📁 router/              # Vue Router
+│   │   └─ 🛣 index.js
+│   │
+│   ├─ 📁 services/            # API and utility services
+│   │   ├─ ⚙ EventService.js
+│   │   └─ ⚙ FetchUtils.js
+│   │
+│   ├─ 📁 store/               # Vuex Store
+│   │   ├─ 🏪 modules/
+│   │   │   ├─ 🗄 HomeViewStore.js
+│   │   │   ├─ 🗄 HistoryStore.js
+│   │   │   └─ 🗄 notificationStore.js
+│   │   └─ 🏪 index.js
+│   │
+│   ├─ ⚡ utils.js             # Utility functions
+│   └─ 🏠 App.vue              # Root Vue component
+│
+├─ 📄 package.json
+├─ 📄 package-lock.json
+├─ 📄 vite.config.js
+└─ 📄 README.md

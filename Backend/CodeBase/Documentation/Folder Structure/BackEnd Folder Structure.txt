@@ -1,0 +1,32 @@
+📦 root
+├── 📁 assets
+│   └── 📁 ml_memory
+│       ├── 📁 artifacts
+│       │   ├── 📄 config
+│       │   ├── 📄 scaler_features.joblib
+│       │   └── 📁 tokenizer
+│       ├── 📁 model
+│       │   └── 📄 Transformer_FNN_model.pt
+│       └── 📁 version_of_dependencies
+├── 📁 documentation
+│   └── 📄 folderstructure.txt
+├── 📁 src
+│   ├── 📄 app.py
+│   ├── 📁 custom_packages
+│   │   ├── 🧠 Appointment_Prediction
+│   │   │   ├── 📄 Model_Manager.py
+│   │   │   ├── 📄 Model_Prediction.py
+│   │   │   └── 📁 artifacts (optional local artifacts)
+│   │   └── 🤖 Openai_Handler
+│   │       ├── 📄 openai_api_handler.py
+│   │       └── 📄 validator.py
+│   └── 📁 routes
+│       ├── 📄 appointment_prediction_routes.py
+│       ├── 📄 comment_generation_routes.py
+│       └── 📄 catch_all_routes.py
+├── 📄 .env
+├── 📄 requirements.txt
+├── 📄 README.md
+├── 📄 .gitignore
+├── 📄 Dockerfile
+└── 📄 supervisord.conf

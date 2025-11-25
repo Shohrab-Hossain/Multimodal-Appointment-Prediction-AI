@@ -1,0 +1,11 @@
+Python==3.10.12
+
+boto3==1.35.10
+Flask==3.0.3
+Flask-Cors==5.0.0
+numpy==1.26.4
+openai==1.43.0
+pandas==2.1.4
+python-dotenv==1.0.1
+requests==2.32.3
+scikit-learn==1.5.2

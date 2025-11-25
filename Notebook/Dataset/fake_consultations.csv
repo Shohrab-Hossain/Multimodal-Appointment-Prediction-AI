@@ -1,0 +1,101 @@
+age,slot_time,concern,submitted_comment,converted
+45,evening,pain,Severe pain; prefers evening slot.,0
+88,afternoon,pain,Patient reports pain in the afternoon.,1
+77,afternoon,sensitivity,Patient reports sensitivity in the afternoon.,0
+77,afternoon,checkup,"checkup issues, requesting appointment in the afternoon.",0
+21,evening,pain,"pain issues, requesting appointment in the evening.",1
+45,evening,orthodontics,Patient reports orthodontics in the evening.,1
+30,morning,implant,"implant issues, requesting appointment in the morning.",1
+62,afternoon,alignment,Wants consultation for alignment. Has tried home remedies.,1
+18,afternoon,implant,Follow-up for implant — needs review.,1
+60,morning,filling,Severe filling; prefers morning slot.,0
+39,afternoon,filling,Wants consultation for filling. Has tried home remedies.,0
+34,morning,implant,Severe implant; prefers morning slot.,0
+48,morning,filling,"filling issues, requesting appointment in the morning.",0
+65,morning,orthodontics,Wants consultation for orthodontics. Has tried home remedies.,0
+42,afternoon,orthodontics,Follow-up for orthodontics — needs review.,0
+84,evening,cleaning,"cleaning issues, requesting appointment in the evening.",0
+39,afternoon,whitening,Patient reports whitening in the afternoon.,0
+77,evening,alignment,Wants consultation for alignment. Has tried home remedies.,1
+73,afternoon,alignment,Complains of alignment since last week.,0
+89,morning,crown,Patient reports crown in the morning.,0
+42,morning,pain,"pain issues, requesting appointment in the morning.",0
+45,morning,cleaning,Follow-up for cleaning — needs review.,1
+61,morning,filling,"filling issues, requesting appointment in the morning.",0
+77,evening,sensitivity,"Minor sensitivity, no prior treatment.",0
+89,morning,cleaning,"Minor cleaning, no prior treatment.",0
+60,evening,filling,"Minor filling, no prior treatment.",1
+48,morning,implant,Follow-up for implant — needs review.,0
+29,evening,implant,Follow-up for implant — needs review.,1
+44,morning,orthodontics,Patient reports orthodontics in the morning.,0
+51,afternoon,filling,"filling issues, requesting appointment in the afternoon.",0
+60,afternoon,pain,Wants consultation for pain. Has tried home remedies.,1
+48,evening,pain,Patient reports pain in the evening.,1
+43,afternoon,filling,Complains of filling since last week.,0
+82,morning,checkup,Follow-up for checkup — needs review.,1
+47,morning,crown,"crown issues, requesting appointment in the morning.",1
+60,morning,implant,"Minor implant, no prior treatment.",1
+25,afternoon,orthodontics,Severe orthodontics; prefers afternoon slot.,0
+86,morning,whitening,Follow-up for whitening — needs review.,1
+28,afternoon,alignment,Wants consultation for alignment. Has tried home remedies.,0
+43,evening,sensitivity,"sensitivity issues, requesting appointment in the evening.",1
+48,evening,filling,"filling issues, requesting appointment in the evening.",1
+87,afternoon,implant,Severe implant; prefers afternoon slot.,1
+28,evening,crown,Follow-up for crown — needs review.,1
+79,evening,whitening,Wants consultation for whitening. Has tried home remedies.,1
+49,afternoon,cleaning,Follow-up for cleaning — needs review.,1
+23,morning,orthodontics,Complains of orthodontics since last week.,1
+31,morning,cleaning,Wants consultation for cleaning. Has tried home remedies.,0
+74,evening,filling,"filling issues, requesting appointment in the evening.",0
+56,evening,sensitivity,"Minor sensitivity, no prior treatment.",1
+54,morning,cleaning,Follow-up for cleaning — needs review.,0
+49,evening,checkup,Follow-up for checkup — needs review.,0
+51,evening,orthodontics,Wants consultation for orthodontics. Has tried home remedies.,1
+29,morning,implant,Wants consultation for implant. Has tried home remedies.,0
+87,afternoon,sensitivity,Wants consultation for sensitivity. Has tried home remedies.,0
+74,morning,pain,Follow-up for pain — needs review.,0
+87,evening,pain,Severe pain; prefers evening slot.,1
+41,evening,alignment,Severe alignment; prefers evening slot.,0
+40,afternoon,sensitivity,"sensitivity issues, requesting appointment in the afternoon.",0
+38,afternoon,pain,Complains of pain since last week.,0
+39,evening,alignment,Complains of alignment since last week.,1
+58,afternoon,checkup,Follow-up for checkup — needs review.,0
+56,afternoon,filling,"filling issues, requesting appointment in the afternoon.",0
+42,morning,sensitivity,Severe sensitivity; prefers morning slot.,1
+89,morning,alignment,Complains of alignment since last week.,0
+83,afternoon,pain,"Minor pain, no prior treatment.",1
+69,afternoon,implant,Severe implant; prefers afternoon slot.,1
+55,morning,crown,Patient reports crown in the morning.,0
+27,afternoon,cleaning,Complains of cleaning since last week.,0
+66,evening,orthodontics,"orthodontics issues, requesting appointment in the evening.",0
+18,morning,checkup,Follow-up for checkup — needs review.,0
+61,morning,implant,Complains of implant since last week.,1
+88,evening,orthodontics,"Minor orthodontics, no prior treatment.",1
+60,morning,filling,"Minor filling, no prior treatment.",0
+48,evening,cleaning,"Minor cleaning, no prior treatment.",0
+87,evening,whitening,Patient reports whitening in the evening.,0
+46,afternoon,whitening,Wants consultation for whitening. Has tried home remedies.,0
+50,morning,cleaning,Severe cleaning; prefers morning slot.,0
+67,afternoon,alignment,"Minor alignment, no prior treatment.",0
+68,morning,cleaning,Follow-up for cleaning — needs review.,1
+87,evening,cleaning,Severe cleaning; prefers evening slot.,0
+56,morning,alignment,"alignment issues, requesting appointment in the morning.",0
+64,evening,orthodontics,Patient reports orthodontics in the evening.,0
+36,afternoon,crown,Follow-up for crown — needs review.,0
+55,afternoon,filling,"Minor filling, no prior treatment.",0
+46,evening,crown,Complains of crown since last week.,0
+60,evening,pain,"Minor pain, no prior treatment.",0
+43,morning,crown,"Minor crown, no prior treatment.",1
+28,evening,crown,"Minor crown, no prior treatment.",1
+67,afternoon,crown,Follow-up for crown — needs review.,0
+39,afternoon,implant,"implant issues, requesting appointment in the afternoon.",1
+34,morning,cleaning,Follow-up for cleaning — needs review.,0
+74,afternoon,crown,"Minor crown, no prior treatment.",1
+53,afternoon,sensitivity,Follow-up for sensitivity — needs review.,1
+49,morning,whitening,Follow-up for whitening — needs review.,0
+62,morning,implant,Severe implant; prefers morning slot.,1
+70,evening,filling,Severe filling; prefers evening slot.,1
+45,morning,cleaning,Severe cleaning; prefers morning slot.,0
+70,afternoon,sensitivity,Follow-up for sensitivity — needs review.,1
+80,evening,sensitivity,Follow-up for sensitivity — needs review.,0
+22,evening,implant,"Minor implant, no prior treatment.",1

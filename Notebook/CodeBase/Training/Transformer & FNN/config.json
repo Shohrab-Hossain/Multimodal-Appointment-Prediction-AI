@@ -1,0 +1,15 @@
+{
+    "transformer_model": "distilbert-base-uncased",
+    
+    "text_column": "submitted_comment",
+    "numeric_columns": [ "age" ],
+    "categorical_columns": [ "slot_time", "concern"],
+
+    "categorical_mappings": {},
+    "categorical_dims": [],
+    "categorical_embed_dims": [],
+    
+    "label_column": "converted",
+
+    "max_length": 128
+}

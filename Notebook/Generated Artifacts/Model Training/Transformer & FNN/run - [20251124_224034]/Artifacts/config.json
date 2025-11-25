@@ -1,0 +1,40 @@
+{
+    "transformer_model": "distilbert-base-uncased",
+    "text_column": "submitted_comment",
+    "numeric_columns": [
+        "age"
+    ],
+    "categorical_columns": [
+        "slot_time",
+        "concern"
+    ],
+    "categorical_mappings": {
+        "slot_time": {
+            "afternoon": 0,
+            "evening": 1,
+            "morning": 2
+        },
+        "concern": {
+            "alignment": 0,
+            "checkup": 1,
+            "cleaning": 2,
+            "crown": 3,
+            "filling": 4,
+            "implant": 5,
+            "orthodontics": 6,
+            "pain": 7,
+            "sensitivity": 8,
+            "whitening": 9
+        }
+    },
+    "categorical_dims": [
+        3,
+        10
+    ],
+    "categorical_embed_dims": [
+        4,
+        5
+    ],
+    "label_column": "converted",
+    "max_length": 128
+}
